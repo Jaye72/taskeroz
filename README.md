@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| **Live URL** | 🔗 _[Add your live link here]_ |
+| **Live URL** | 🔗 _(https://taskeroz.netlify.app/)_ |
 
 ---
 
